@@ -87,6 +87,7 @@
 | [0441-arranging-coins](https://github.com/sunny1074/DSA/tree/master/0441-arranging-coins) |
 | [0492-construct-the-rectangle](https://github.com/sunny1074/DSA/tree/master/0492-construct-the-rectangle) |
 | [0788-rotated-digits](https://github.com/sunny1074/DSA/tree/master/0788-rotated-digits) |
+| [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Recursion
 |  |
@@ -173,6 +174,7 @@
 | [0896-monotonic-array](https://github.com/sunny1074/DSA/tree/master/0896-monotonic-array) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sunny1074/DSA/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1200-minimum-absolute-difference](https://github.com/sunny1074/DSA/tree/master/1200-minimum-absolute-difference) |
+| [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sunny1074/DSA/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sunny1074/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -259,6 +261,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sunny1074/DSA/tree/master/0204-count-primes) |
+| [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
@@ -320,4 +323,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sunny1074/DSA/tree/master/0292-nim-game) |
+## Prime Factorization
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
