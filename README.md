@@ -77,6 +77,7 @@
 | [0231-power-of-two](https://github.com/sunny1074/DSA/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/sunny1074/DSA/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sunny1074/DSA/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/sunny1074/DSA/tree/master/0401-binary-watch) |
 ## Math
 |  |
 | ------- |
@@ -335,4 +336,8 @@
 |  |
 | ------- |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/sunny1074/DSA/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
