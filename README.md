@@ -178,6 +178,7 @@
 | [0896-monotonic-array](https://github.com/sunny1074/DSA/tree/master/0896-monotonic-array) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sunny1074/DSA/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1200-minimum-absolute-difference](https://github.com/sunny1074/DSA/tree/master/1200-minimum-absolute-difference) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sunny1074/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sunny1074/DSA/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -345,4 +346,5 @@
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/sunny1074/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sunny1074/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 <!---LeetCode Topics End-->
