@@ -78,6 +78,7 @@
 | [0338-counting-bits](https://github.com/sunny1074/DSA/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sunny1074/DSA/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/sunny1074/DSA/tree/master/0401-binary-watch) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sunny1074/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Math
 |  |
 | ------- |
@@ -89,6 +90,7 @@
 | [0396-rotate-function](https://github.com/sunny1074/DSA/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/sunny1074/DSA/tree/master/0441-arranging-coins) |
 | [0492-construct-the-rectangle](https://github.com/sunny1074/DSA/tree/master/0492-construct-the-rectangle) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sunny1074/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/sunny1074/DSA/tree/master/0788-rotated-digits) |
 | [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -267,6 +269,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sunny1074/DSA/tree/master/0204-count-primes) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sunny1074/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Sieve Theory
 |  |
 | ------- |
