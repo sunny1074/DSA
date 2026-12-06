@@ -176,6 +176,7 @@
 | [0228-summary-ranges](https://github.com/sunny1074/DSA/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0322-coin-change](https://github.com/sunny1074/DSA/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0396-rotate-function](https://github.com/sunny1074/DSA/tree/master/0396-rotate-function) |
@@ -199,6 +200,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 ## Sorting
 |  |
 | ------- |
@@ -262,6 +264,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sunny1074/DSA/tree/master/0054-spiral-matrix) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 ## Enumeration
 |  |
@@ -298,6 +301,7 @@
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sunny1074/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 ## Data Stream
 |  |
 | ------- |
