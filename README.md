@@ -175,6 +175,7 @@
 | [0204-count-primes](https://github.com/sunny1074/DSA/tree/master/0204-count-primes) |
 | [0228-summary-ranges](https://github.com/sunny1074/DSA/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/sunny1074/DSA/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0396-rotate-function](https://github.com/sunny1074/DSA/tree/master/0396-rotate-function) |
@@ -197,6 +198,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
 ## Sorting
 |  |
 | ------- |
@@ -295,6 +297,7 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sunny1074/DSA/tree/master/0295-find-median-from-data-stream) |
+| [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
 ## Data Stream
 |  |
 | ------- |
