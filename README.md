@@ -193,6 +193,7 @@
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sunny1074/DSA/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sunny1074/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/sunny1074/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2974-minimum-number-game](https://github.com/sunny1074/DSA/tree/master/2974-minimum-number-game) |
 ## Prefix Sum
@@ -201,6 +202,7 @@
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [1480-running-sum-of-1d-array](https://github.com/sunny1074/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Sorting
 |  |
 | ------- |
