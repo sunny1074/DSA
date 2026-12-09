@@ -83,6 +83,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sunny1074/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sunny1074/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/sunny1074/DSA/tree/master/0204-count-primes) |
@@ -164,6 +165,7 @@
 | [0018-4sum](https://github.com/sunny1074/DSA/tree/master/0018-4sum) |
 | [0041-first-missing-positive](https://github.com/sunny1074/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/sunny1074/DSA/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sunny1074/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sunny1074/DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/sunny1074/DSA/tree/master/0075-sort-colors) |
@@ -267,6 +269,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sunny1074/DSA/tree/master/0054-spiral-matrix) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
