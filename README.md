@@ -7,6 +7,7 @@
 | [0098-validate-binary-search-tree](https://github.com/sunny1074/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sunny1074/DSA/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sunny1074/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/sunny1074/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sunny1074/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Depth-First Search
 |  |
@@ -32,6 +33,7 @@
 | [0098-validate-binary-search-tree](https://github.com/sunny1074/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sunny1074/DSA/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sunny1074/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/sunny1074/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sunny1074/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Linked List
 |  |
@@ -70,6 +72,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/sunny1074/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/sunny1074/DSA/tree/master/0441-arranging-coins) |
+| [0450-delete-node-in-a-bst](https://github.com/sunny1074/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sunny1074/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Bit Manipulation
 |  |
