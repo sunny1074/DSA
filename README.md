@@ -145,6 +145,7 @@
 | [0389-find-the-difference](https://github.com/sunny1074/DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/sunny1074/DSA/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/sunny1074/DSA/tree/master/0680-valid-palindrome-ii) |
+| [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
 ## String Matching
 |  |
 | ------- |
@@ -201,6 +202,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sunny1074/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sunny1074/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sunny1074/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2974-minimum-number-game](https://github.com/sunny1074/DSA/tree/master/2974-minimum-number-game) |
 ## Prefix Sum
