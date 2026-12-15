@@ -87,6 +87,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/sunny1074/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sunny1074/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sunny1074/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/sunny1074/DSA/tree/master/0204-count-primes) |
@@ -109,6 +110,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sunny1074/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sunny1074/DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/sunny1074/DSA/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/sunny1074/DSA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/sunny1074/DSA/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/sunny1074/DSA/tree/master/0338-counting-bits) |
@@ -377,4 +379,8 @@
 | [0643-maximum-average-subarray-i](https://github.com/sunny1074/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sunny1074/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sunny1074/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sunny1074/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
