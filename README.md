@@ -203,6 +203,7 @@
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sunny1074/DSA/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sunny1074/DSA/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sunny1074/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1470-shuffle-the-array](https://github.com/sunny1074/DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sunny1074/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sunny1074/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
