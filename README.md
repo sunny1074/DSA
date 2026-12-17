@@ -74,6 +74,7 @@
 | [0441-arranging-coins](https://github.com/sunny1074/DSA/tree/master/0441-arranging-coins) |
 | [0450-delete-node-in-a-bst](https://github.com/sunny1074/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sunny1074/DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0713-subarray-product-less-than-k](https://github.com/sunny1074/DSA/tree/master/0713-subarray-product-less-than-k) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -193,6 +194,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/sunny1074/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/sunny1074/DSA/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/sunny1074/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/sunny1074/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0874-walking-robot-simulation](https://github.com/sunny1074/DSA/tree/master/0874-walking-robot-simulation) |
 | [0896-monotonic-array](https://github.com/sunny1074/DSA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/sunny1074/DSA/tree/master/0905-sort-array-by-parity) |
@@ -215,6 +217,7 @@
 | [0238-product-of-array-except-self](https://github.com/sunny1074/DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/sunny1074/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sunny1074/DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [0713-subarray-product-less-than-k](https://github.com/sunny1074/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sunny1074/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Sorting
 |  |
@@ -381,6 +384,7 @@
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/sunny1074/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/sunny1074/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sunny1074/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sunny1074/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Memoization
