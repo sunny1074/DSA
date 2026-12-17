@@ -191,6 +191,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0396-rotate-function](https://github.com/sunny1074/DSA/tree/master/0396-rotate-function) |
 | [0495-teemo-attacking](https://github.com/sunny1074/DSA/tree/master/0495-teemo-attacking) |
+| [0496-next-greater-element-i](https://github.com/sunny1074/DSA/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sunny1074/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/sunny1074/DSA/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/sunny1074/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -239,6 +240,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sunny1074/DSA/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sunny1074/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0496-next-greater-element-i](https://github.com/sunny1074/DSA/tree/master/0496-next-greater-element-i) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -261,6 +263,7 @@
 | [0242-valid-anagram](https://github.com/sunny1074/DSA/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/sunny1074/DSA/tree/master/0389-find-the-difference) |
+| [0496-next-greater-element-i](https://github.com/sunny1074/DSA/tree/master/0496-next-greater-element-i) |
 | [0874-walking-robot-simulation](https://github.com/sunny1074/DSA/tree/master/0874-walking-robot-simulation) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -279,6 +282,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sunny1074/DSA/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/sunny1074/DSA/tree/master/0496-next-greater-element-i) |
 ## Matrix
 |  |
 | ------- |
