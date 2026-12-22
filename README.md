@@ -138,6 +138,7 @@
 | [0295-find-median-from-data-stream](https://github.com/sunny1074/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunny1074/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/sunny1074/DSA/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/sunny1074/DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/sunny1074/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/sunny1074/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/sunny1074/DSA/tree/master/0905-sort-array-by-parity) |
@@ -148,6 +149,7 @@
 | [0242-valid-anagram](https://github.com/sunny1074/DSA/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/sunny1074/DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/sunny1074/DSA/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/sunny1074/DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/sunny1074/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/sunny1074/DSA/tree/master/0709-to-lower-case) |
 | [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
