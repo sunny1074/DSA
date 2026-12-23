@@ -140,6 +140,7 @@
 | [0392-is-subsequence](https://github.com/sunny1074/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/sunny1074/DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/sunny1074/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0696-count-binary-substrings](https://github.com/sunny1074/DSA/tree/master/0696-count-binary-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/sunny1074/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/sunny1074/DSA/tree/master/0905-sort-array-by-parity) |
 ## String
@@ -151,6 +152,7 @@
 | [0392-is-subsequence](https://github.com/sunny1074/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/sunny1074/DSA/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/sunny1074/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0696-count-binary-substrings](https://github.com/sunny1074/DSA/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/sunny1074/DSA/tree/master/0709-to-lower-case) |
 | [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
 ## String Matching
