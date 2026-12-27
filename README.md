@@ -87,6 +87,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/sunny1074/DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/sunny1074/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sunny1074/DSA/tree/master/0189-rotate-array) |
