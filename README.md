@@ -102,6 +102,7 @@
 | [0788-rotated-digits](https://github.com/sunny1074/DSA/tree/master/0788-rotated-digits) |
 | [1390-four-divisors](https://github.com/sunny1074/DSA/tree/master/1390-four-divisors) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sunny1074/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
+| [3894-traffic-signal-color](https://github.com/sunny1074/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -156,6 +157,7 @@
 | [0696-count-binary-substrings](https://github.com/sunny1074/DSA/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/sunny1074/DSA/tree/master/0709-to-lower-case) |
 | [1816-truncate-sentence](https://github.com/sunny1074/DSA/tree/master/1816-truncate-sentence) |
+| [3894-traffic-signal-color](https://github.com/sunny1074/DSA/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -286,6 +288,7 @@
 | [0566-reshape-the-matrix](https://github.com/sunny1074/DSA/tree/master/0566-reshape-the-matrix) |
 | [0874-walking-robot-simulation](https://github.com/sunny1074/DSA/tree/master/0874-walking-robot-simulation) |
 | [2974-minimum-number-game](https://github.com/sunny1074/DSA/tree/master/2974-minimum-number-game) |
+| [3894-traffic-signal-color](https://github.com/sunny1074/DSA/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
