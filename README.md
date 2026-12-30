@@ -182,6 +182,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sunny1074/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/sunny1074/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/sunny1074/DSA/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/sunny1074/DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/sunny1074/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sunny1074/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sunny1074/DSA/tree/master/0054-spiral-matrix) |
@@ -394,6 +395,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/sunny1074/DSA/tree/master/0046-permutations) |
 | [0401-binary-watch](https://github.com/sunny1074/DSA/tree/master/0401-binary-watch) |
 ## Sliding Window
 |  |
